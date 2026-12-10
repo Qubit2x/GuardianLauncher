@@ -1,6 +1,18 @@
 [
   {
     "date": "2026-12-11",
+    "title": "Guardian Launcher 1.2.4 is out",
+    "text": "The app now checks for updates by itself every time it starts, and again when you come back to it.\nYour imported game, settings and controls stay. No re-import needed.",
+    "version": "1.2.4"
+  },
+  {
+    "date": "2026-12-11",
+    "title": "Guardian Launcher 1.2.3 is out",
+    "text": "Fixes the update check: 1.2.1 and 1.2.2 could not read GitHub's download links. Please install 1.2.3 by hand once; after that the app updates itself.\nYour imported game, settings and controls stay. No re-import needed.",
+    "version": "1.2.3"
+  },
+  {
+    "date": "2026-12-11",
     "title": "Guardian Launcher 1.2.2 is out",
     "text": "A small update to test the Update button.\nYour imported game, settings and controls stay. No re-import needed.",
     "version": "1.2.2"
