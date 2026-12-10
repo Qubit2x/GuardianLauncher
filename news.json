@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-11",
+    "title": "Guardian Launcher 1.2.2 is out",
+    "text": "A small update to test the Update button.\nYour imported game, settings and controls stay. No re-import needed.",
+    "version": "1.2.2"
+  },
+  {
     "date": "2026-12-10",
     "title": "Guardian Launcher 1.2.1 is out",
     "text": "The first public release. If a new version becomes available the app tells you it is ready, and updates with one tap.\nYour imported game, settings and controls stay. No re-import needed.",
