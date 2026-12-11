@@ -1,6 +1,12 @@
 [
   {
     "date": "2026-12-11",
+    "title": "Guardian Launcher 1.2.7 is out",
+    "text": "A new graphics fix for phones with the newest Snapdragon chips (Adreno 8xx: Galaxy S25/S26, Z Fold 7, AYN Odin 3 and others). Please send a problem report and tell me how it looks.\nYour imported game, settings and controls stay. No re-import needed.",
+    "version": "1.2.7"
+  },
+  {
+    "date": "2026-12-11",
     "title": "Guardian Launcher 1.2.6 is out",
     "text": "A graphics fix for phones with the newest Snapdragon chips (Adreno 8xx, e.g. Galaxy S26 Ultra, AYN Odin 3). If the picture still looks wrong, please send a problem report.\nYour imported game, settings and controls stay. No re-import needed.",
     "version": "1.2.6"
