@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-17",
+    "title": "Guardian Launcher 1.2.9 is out",
+    "text": "Older Adreno devices like the Retroid Pocket 5 should now get past the phone check: the app no longer asks for a graphics feature the game never uses. These chips are older, so expect lower speed than on newer phones.\nYour imported game, settings and controls stay. No re-import needed.",
+    "version": "1.2.9"
+  },
+  {
     "date": "2026-12-16",
     "title": "Guardian Launcher 1.2.8 is out",
     "text": "Graphics drivers: phones with Adreno 6xx/7xx on Android 10-14 whose own driver is too old (for example the Retroid Pocket 5) can now use Turnip, a fix for Galaxy S23 screen glitches, and an option to load your own driver file (Options > Graphics driver). Sound now comes back by itself when another app takes it.\nYour imported game, settings and controls stay. No re-import needed.",
